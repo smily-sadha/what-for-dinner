@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "554683717548",
+    "project_id": "whats-for-dinner-61621",
+    "storage_bucket": "whats-for-dinner-61621.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554683717548:android:5158b7c7e495b0bc3e4c09",
+        "android_client_info": {
+          "package_name": "com.example.whats_for_dinner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCejUZof5W0IK_cfY3VY6MEMvmorZVv2Zc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
